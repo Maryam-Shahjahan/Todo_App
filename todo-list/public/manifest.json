@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "My Personal Todo",
+  "version": "1.0.0",
+  "description": "My personal Todo list extension",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Learning Task"
+  }
+}
